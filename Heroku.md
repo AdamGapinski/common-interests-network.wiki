@@ -5,5 +5,5 @@
 4. commit your changes to your local branch f. e. herokuBranch
 5. make sure application.properties doesn't replace address profile with this line spring.profiles.active=local
 6. add remote profile at heroku config variables:
-heroku config:set SPRINT_PROFILES_ACTIVE=remote
+heroku config:set SPRING_PROFILES_ACTIVE=remote
 7. git push heroku herokuBranch:master
