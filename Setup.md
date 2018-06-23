@@ -1,6 +1,6 @@
 1. Build project using gradle
 2. Copy application.properties to application-local.properties which is ignored by gitignore
-3. In your application-local.properties you need to change below values to match client config:
+3. In your application-local.properties you need to change below values to match client's config:
 
 client.address= (f.e. http://localhost:3000)
 
