@@ -8,3 +8,4 @@ Client frontend part you can find here: [frontend](https://github.com/AdamGapins
 
 
 * [Setup](https://github.com/AdamGapinski/common-interests-network/wiki/Setup)
+* [Heroku](https://github.com/AdamGapinski/common-interests-network/wiki/Heroku)
