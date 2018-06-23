@@ -4,7 +4,7 @@ This is server backend for application which focus on sharing interest-based pos
 
 Main functionality is that you can easily change which categories you can look at on given moment.
 
-Client frontend part you can find here: [frontend](https://github.com/AdamGapinski/com-int-net-web-app)
+Client frontend part you can find here: [frontend](https://github.com/AdamGapinski/com-int-net-web-app/wiki)
 
 
 * [Setup](https://github.com/AdamGapinski/common-interests-network/wiki/Setup)
